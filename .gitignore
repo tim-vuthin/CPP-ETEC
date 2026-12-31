@@ -1,0 +1,23 @@
+# Ignore executable files
+*.exe
+
+# Ignore object files
+*.o
+*.obj
+
+# Ignore compiled files
+*.out
+*.dll
+*.so
+
+# Ignore debug files
+*.pdb
+
+# Ignore build folders
+build/
+bin/
+Debug/
+Release/
+
+# Ignore IDE files
+.vscode/
