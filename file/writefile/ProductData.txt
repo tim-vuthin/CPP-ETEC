@@ -1,0 +1,2 @@
+	009	Fanta	Drink	0.69	50
+	002	Fanta	Drink	0.99	48
